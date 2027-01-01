@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>awesome-skills — Curated SKILL.md index and decision guide</title>
+  <meta name="description" content="A researched, category-organized library of 97 AI agent skills for Claude Code, Codex, Antigravity, and Cursor with a live decision picker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" style="width:14px;height:14px;stroke-width:2">
+            <rect x="4" y="4" width="6" height="6" rx="1"></rect>
+            <rect x="14" y="4" width="6" height="6" rx="1"></rect>
+            <rect x="4" y="14" width="6" height="6" rx="1"></rect>
+            <path d="M14 17h6M17 14v6"></path>
+          </svg>
+        </span>
+        <span>awesome-skills</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#picker">Picker</a>
+        <a href="#categories">Categories</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#workflows">Workflows</a>
+        <a href="#install">Install</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-quiet btn-icon" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+          <span id="theme-icon"></span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="https://github.com/maruf-pfc/awesome-skills" target="_blank" rel="noopener">GitHub</a>
+        <button class="btn btn-quiet btn-icon mobile-menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg class="icon" viewBox="0 0 24 24"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#picker">Picker</a>
+    <a href="#categories">Categories</a>
+    <a href="#catalog">Catalog</a>
+    <a href="#workflows">Workflows</a>
+    <a href="#install">Install</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Asymmetric Split Hero with Live Decision Workbench -->
+    <section class="hero-section" id="picker">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Choose the right agent skill before you install it</h1>
+          <p class="hero-lead">
+            A category-organized field manual of verified <code>SKILL.md</code> packages for Claude Code, Codex, Antigravity, and Cursor. Sourced from GetKeyframes, Higgsfield, Charlie Hills, Skills Dojo, and local Neon skills.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#catalog">Browse catalog</a>
+            <a class="btn btn-lg" href="#install">Setup guide</a>
+          </div>
+          <div class="hero-ledger" aria-label="Catalog summary">
+            <div>
+              <div class="ledger-val" id="stat-total">0</div>
+              <div class="ledger-label">Verified skills</div>
+            </div>
+            <div>
+              <div class="ledger-val" id="stat-cats">0</div>
+              <div class="ledger-label">Categories</div>
+            </div>
+            <div>
+              <div class="ledger-val" id="stat-free">0</div>
+              <div class="ledger-label">No API key</div>
+            </div>
+            <div>
+              <div class="ledger-val" id="stat-local">0</div>
+              <div class="ledger-label">Installed locally</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="workbench" aria-label="Interactive skill picker">
+          <div class="workbench-head">
+            <span class="workbench-title">Skill picker</span>
+            <span class="workbench-sub">3 quick filters</span>
+          </div>
+
+          <div class="step-block">
+            <div class="step-label">
+              <span class="kbd">1</span>
+              <span>Task</span>
+            </div>
+            <div class="goal-grid" id="wizard-goals" role="group" aria-label="Select task category"></div>
+          </div>
+
+          <div class="step-block">
+            <div class="step-label">
+              <span class="kbd">2</span>
+              <span>Situation</span>
+            </div>
+            <div class="pill-row" id="wizard-situations" role="group" aria-label="Select specific situation"></div>
+          </div>
+
+          <div class="step-block">
+            <div class="step-label">
+              <span class="kbd">3</span>
+              <span>Constraints</span>
+            </div>
+            <div class="pill-row" role="group" aria-label="Filter by constraints">
+              <button class="choice-pill pref" type="button" data-pref="freeOnly">No required key</button>
+              <button class="choice-pill pref" type="button" data-pref="offlineOnly">Offline local</button>
+              <button class="choice-pill pref" type="button" data-pref="windowsOnly">Windows</button>
+              <button class="choice-pill pref" type="button" data-pref="permissiveOnly">MIT / Apache</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Live Recommendation Output Band -->
+    <section class="recommendation-band" aria-live="polite" aria-label="Recommended skill">
+      <div class="container" id="wizard-result"></div>
+    </section>
+
+    <!-- Category Directory -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Categories</h2>
+            <p>Select a group to filter the catalog index below.</p>
+          </div>
+        </div>
+        <div class="cat-grid" id="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Complete Searchable Catalog -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Catalog index</h2>
+            <p>Every folder keeps its upstream <code>SKILL.md</code> alongside a <code>SOURCE.md</code> card noting license, runtime, and attribution.</p>
+          </div>
+          <div class="segmented" role="group" aria-label="View mode">
+            <button id="view-cards" class="active" type="button" aria-pressed="true">Cards</button>
+            <button id="view-table" type="button" aria-pressed="false">Table</button>
+          </div>
+        </div>
+
+        <div class="toolbar" role="search">
+          <div class="search-wrap">
+            <label class="sr-only" for="filter-search">Search catalog</label>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.2" y2="16.2"></line></svg>
+            <input type="search" id="filter-search" class="search-input" placeholder="Search skills, authors, or tags" autocomplete="off" />
+            <span class="kbd" aria-hidden="true">/</span>
+          </div>
+
+          <label class="sr-only" for="filter-category">Category</label>
+          <select id="filter-category" class="select">
+            <option value="">All categories</option>
+          </select>
+
+          <label class="sr-only" for="filter-source">Source</label>
+          <select id="filter-source" class="select">
+            <option value="">All sources</option>
+            <option value="GetKeyframes">GetKeyframes</option>
+            <option value="Higgsfield">Higgsfield</option>
+            <option value="Charlie Hills">Charlie Hills</option>
+            <option value="Skills Dojo">Skills Dojo</option>
+            <option value="Pre-installed locally">Local Neon</option>
+          </select>
+
+          <label class="sr-only" for="filter-api">API key requirement</label>
+          <select id="filter-api" class="select">
+            <option value="">Any API key</option>
+            <option value="no">No key</option>
+            <option value="optional">Optional key</option>
+            <option value="yes">Key required</option>
+          </select>
+
+          <label class="sr-only" for="filter-license">License</label>
+          <select id="filter-license" class="select">
+            <option value="">Any license</option>
+            <option value="permissive">MIT / Apache</option>
+            <option value="agpl">AGPL-3.0</option>
+            <option value="prop">Proprietary / Hosted</option>
+          </select>
+
+          <label class="check-toggle">
+            <input type="checkbox" id="filter-local" />
+            <span>Installed locally</span>
+          </label>
+
+          <button class="btn btn-quiet btn-sm" id="btn-reset" type="button">Reset</button>
+        </div>
+
+        <div class="result-bar">
+          <span id="result-count" class="mono" aria-live="polite">Loading catalog</span>
+          <span>Press <span class="kbd">/</span> to search, <span class="kbd">Esc</span> to close a preview</span>
+        </div>
+
+        <div id="catalog-container"></div>
+      </div>
+    </section>
+
+    <!-- Multi-Skill Workflows -->
+    <section class="section" id="workflows">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Common workflows</h2>
+            <p>Run skills in sequence so cuts, captions, copy, and audits stay aligned.</p>
+          </div>
+        </div>
+        <div class="workflows-grid">
+          <article class="workflow-card">
+            <h3>Talking-head reel pipeline</h3>
+            <p>Turn one raw phone take into a vertical 9:16 video with checked loudness.</p>
+            <ol class="workflow-steps">
+              <li><span class="step-num">1</span><span><code>contentskills-edit-first-draft</code> removes false starts, breaths, and filler words</span></li>
+              <li><span class="step-num">2</span><span><code>ffmpeg-skill</code> reframes to 1080×1920, burns subtitles, and normalizes to -14 LUFS</span></li>
+              <li><span class="step-num">3</span><span><code>video-studio-finishing-pro</code> matches exposure across cuts and checks export specs</span></li>
+              <li><span class="step-num">4</span><span><code>contentskills-viral-hooks</code> drafts stronger opening lines to test</span></li>
+            </ol>
+          </article>
+
+          <article class="workflow-card">
+            <h3>Long podcast to social week</h3>
+            <p>Extract clips and written posts from one recorded interview or talk.</p>
+            <ol class="workflow-steps">
+              <li><span class="step-num">1</span><span><code>podcast-edit</code> trims pre-show chat and levels the master track</span></li>
+              <li><span class="step-num">2</span><span><code>claude-shorts</code> or <code>video-studio-clip-miner-pro</code> finds standalone moments</span></li>
+              <li><span class="step-num">3</span><span><code>contentskills-repurpose</code> converts the transcript into LinkedIn posts and threads</span></li>
+              <li><span class="step-num">4</span><span><code>yt-competitive-analysis</code> checks topic framing and outlier titles</span></li>
+            </ol>
+          </article>
+
+          <article class="workflow-card">
+            <h3>Product page and launch</h3>
+            <p>Go from a rough concept to a distinct landing page, copy, and search audit.</p>
+            <ol class="workflow-steps">
+              <li><span class="step-num">1</span><span><code>grilling</code> and <code>brand-discovery</code> expose weak assumptions early</span></li>
+              <li><span class="step-num">2</span><span><code>frontend-design</code> and <code>emil-design-eng</code> shape layout and interaction</span></li>
+              <li><span class="step-num">3</span><span><code>copywriting</code> then <code>humanizer</code> write plain, natural conversion prose</span></li>
+              <li><span class="step-num">4</span><span><code>chat-launch-film</code>, <code>launch</code>, and <code>seo-geo</code> handle rollout</span></li>
+            </ol>
+          </article>
+
+          <article class="workflow-card">
+            <h3>Third-party skill safety check</h3>
+            <p>Inspect any downloaded skill before granting it shell access.</p>
+            <ol class="workflow-steps">
+              <li><span class="step-num">1</span><span><code>skill-inspector</code> audits commands, network calls, and file writes</span></li>
+              <li><span class="step-num">2</span><span>Review the upstream license and runtime in <code>SOURCE.md</code></span></li>
+              <li><span class="step-num">3</span><span>Run the first test on a copied sample file outside your main folder</span></li>
+              <li><span class="step-num">4</span><span>Use <code>skill-creator</code> to record your own repeatable rules</span></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cross-Agent Installation Guide -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Install across agents</h2>
+            <p>One <code>SKILL.md</code> folder works across Antigravity, Claude Code, Codex, and Cursor.</p>
+          </div>
+        </div>
+
+        <div class="install-layout">
+          <div class="install-panel">
+            <div class="install-tabs" role="tablist" aria-label="Target agent">
+              <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="antigravity">Antigravity</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="claude">Claude Code</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="codex">Codex CLI</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="windows">Windows prerequisites</button>
+            </div>
+            <div class="install-body" id="install-body"></div>
+          </div>
+
+          <aside class="notes-panel">
+            <h3>Platform and license notes</h3>
+            <ul class="notes-list">
+              <li><strong>Ghost Editor</strong> is built and tested on Apple-silicon Macs.</li>
+              <li><strong>Claude Shorts</strong> needs WSL 2 on Windows. Use <code>ffmpeg-skill</code> or <code>video-studio-clip-miner-pro</code> natively instead.</li>
+              <li><strong>OpenMontage</strong> uses the copyleft <strong>AGPL-3.0</strong> license. Most other skills in this index are MIT or Apache-2.0.</li>
+              <li><strong>Higgsfield Editorial Motion Graphics</strong> runs as a hosted MCP connector at <code>https://mcp.higgsfield.ai/mcp</code> and requires an account.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Maintained in <a href="https://github.com/maruf-pfc/awesome-skills" target="_blank" rel="noopener">maruf-pfc/awesome-skills</a></span>
+      <span>Upstream licenses preserved in each skill's <code>SOURCE.md</code>. Redesign informed by unslop (CC BY 4.0, @heydamir).</span>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div class="modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal" tabindex="-1">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-title">Skill title</h2>
+          <div class="modal-path" id="modal-sub"></div>
+        </div>
+        <button class="btn btn-sm" id="modal-close" type="button" aria-label="Close skill preview">Close</button>
+      </div>
+
+      <div class="meta-line" id="modal-badges"></div>
+      <p id="modal-bestfor" class="rec-desc" style="margin-top:12px;margin-bottom:0"></p>
+
+      <div class="modal-facts" id="modal-meta"></div>
+
+      <div class="field-label">Install command</div>
+      <div class="code-bar">
+        <code id="modal-install-code"></code>
+        <button class="code-copy-btn" id="modal-copy-cmd" type="button">Copy</button>
+      </div>
+
+      <div class="field-label">Starter prompt</div>
+      <div class="prompt-well" id="modal-prompt"></div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary btn-sm" id="modal-copy-prompt" type="button">Copy prompt</button>
+        <button class="btn btn-sm" id="modal-copy-local" type="button">Copy folder command</button>
+        <a class="btn btn-sm" id="modal-repo-link" target="_blank" rel="noopener">Open in repo</a>
+        <a class="btn btn-sm" id="modal-upstream" target="_blank" rel="noopener">Upstream source</a>
+      </div>
+
+      <div class="field-label">SKILL.md preview</div>
+      <pre class="md-preview" id="modal-preview"></pre>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/catalog.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
