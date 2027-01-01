@@ -4,15 +4,6 @@ A curated, deeply researched, category-organized collection of **108 best-of-the
 
 > **Interactive Skill Picker Website:** Open [`index.html`](./index.html) locally or enable GitHub Pages on `main` (root) to launch the interactive Decision Picker, comparison table, search filters, copyable install commands, starter prompts, and live `SKILL.md` previewer.
 
-## Sources Merged
-
-- [GetKeyframes — Claude Video Editing Skill Guide](https://getkeyframes.com/blogs/guides/claude-video-editing-skill)
-- [Higgsfield — 5 Claude Video Editing Skills: Links, Setup & Prompts](http://higgsfield.ai/@davidho/blogs/5-claude-video-editing-skills-links-setup-prompts)
-- [Charlie Hills — Claude Skills Library](https://charliehills.ai/skills)
-- [Skills Dojo — Agent Skills Directory](https://skillsdojo.com/skills)
-- Standout GitHub community skills (`ponytail`, `caveman`, `unslop`, `impeccable`, `hallmark`, `stop-slop`, `karpathy-guidelines`, `archify`, `graphify`, `last30days`, `karpathy-llm-wiki`, `autoresearch`, `unslop-dashboard`)
-- Pre-installed local Neon Lakebase backend skills (`neondatabase/agent-skills`)
-
 ## Quick Install
 
 ### Windows (PowerShell)
