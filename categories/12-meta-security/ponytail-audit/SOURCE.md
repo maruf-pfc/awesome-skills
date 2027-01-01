@@ -1,4 +1,4 @@
-# Ponytail Audit
+# Ponytail Audit (Repo Quality)
 
 - **Slug:** `ponytail-audit`
 - **Category:** `12-meta-security`
@@ -6,7 +6,7 @@
 - **Upstream URL:** https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail-audit
 - **License:** MIT
 - **Discovered via:** Charlie Hills
-- **Best for:** Audits your project, workspace, or agent instructions for clutter, drift, and broken rules.
+- **Best for:** Quality audit of a whole repo: bugs, security, real load, missing tests, speed, and dead code to delete — most important first.
 - **Runtime:** Any Agent
 - **API Key Required:** No
 - **OS Support:** Windows / macOS / Linux

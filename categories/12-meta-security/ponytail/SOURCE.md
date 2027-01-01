@@ -1,4 +1,4 @@
-# Ponytail
+# Ponytail (Lazy Senior Dev)
 
 - **Slug:** `ponytail`
 - **Category:** `12-meta-security`
@@ -6,7 +6,7 @@
 - **Upstream URL:** https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail
 - **License:** MIT
 - **Discovered via:** Charlie Hills
-- **Best for:** Structured personal workflow & task context manager for long-running AI agent work.
+- **Best for:** Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read.
 - **Runtime:** Any Agent
 - **API Key Required:** No
 - **OS Support:** Windows / macOS / Linux
