@@ -1,6 +1,6 @@
 # awesome-skills
 
-A curated, deeply researched, category-organized collection of **98 best-of-the-best AI agent skills** (`SKILL.md` packages) for **Claude Code, Codex, Antigravity, Cursor**, and any agent supporting the open `SKILL.md` standard.
+A curated, deeply researched, category-organized collection of **108 best-of-the-best AI agent skills** (`SKILL.md` packages) for **Claude Code, Codex, Antigravity, Cursor**, and any agent supporting the open `SKILL.md` standard.
 
 > **Interactive Skill Picker Website:** Open [`index.html`](./index.html) locally or enable GitHub Pages on `main` (root) to launch the interactive Decision Picker, comparison table, search filters, copyable install commands, starter prompts, and live `SKILL.md` previewer.
 
@@ -10,7 +10,7 @@ A curated, deeply researched, category-organized collection of **98 best-of-the-
 - [Higgsfield — 5 Claude Video Editing Skills: Links, Setup & Prompts](http://higgsfield.ai/@davidho/blogs/5-claude-video-editing-skills-links-setup-prompts)
 - [Charlie Hills — Claude Skills Library](https://charliehills.ai/skills)
 - [Skills Dojo — Agent Skills Directory](https://skillsdojo.com/skills)
-- [heydamir/unslop](https://github.com/heydamir/unslop) (CC-BY-4.0, @heydamir)
+- Standout GitHub community skills (`ponytail`, `caveman`, `unslop`, `impeccable`, `hallmark`, `stop-slop`, `karpathy-guidelines`, `archify`, `graphify`, `last30days`, `karpathy-llm-wiki`, `autoresearch`, `unslop-dashboard`)
 - Pre-installed local Neon Lakebase backend skills (`neondatabase/agent-skills`)
 
 ## Quick Install
@@ -39,16 +39,16 @@ winget install Gyan.FFmpeg astral-sh.uv
 | :--- | :---: | :--- |
 | [Video Editing & Cutting](#01-video-editing) | 17 | Raw footage cutting, talking-head reels, multi-take interviews, screen recordings, podcasts, Shorts/Reels, and FFmpeg workflows. |
 | [Animation & Motion Graphics](#02-animation-motion) | 10 | HTML-to-video, Remotion, Manim math videos, 3D cartoon & anime shorts, kinetic typography, and explainers. |
-| [Image, Visual Design & UI](#03-image-design-ui) | 11 | Frontend aesthetics, visual design, brand marks, banners, algorithmic art, diagrams, and Blender art direction. |
-| [Writing, Editing & Copy](#04-writing-copy) | 6 | De-AI humanizing, conversion copywriting, long-form articles, brand discovery, viral hooks, and repurposing. |
+| [Image, Visual Design & UI](#03-image-design-ui) | 14 | Frontend aesthetics, visual design, brand marks, banners, algorithmic art, diagrams, and Blender art direction. |
+| [Writing, Editing & Copy](#04-writing-copy) | 7 | De-AI humanizing, conversion copywriting, long-form articles, brand discovery, viral hooks, and repurposing. |
 | [Marketing, SEO & Ads](#05-marketing-seo) | 9 | Technical/content/GEO SEO audits, launch plans, campaigns, ad creative, and lifecycle email sequences. |
 | [Social Media & YouTube](#06-social-media-youtube) | 5 | LinkedIn content, Instagram & cuboid carousels, YouTube competitive analysis, and platform automation. |
 | [Sales, Support & PR](#07-sales-support-pr) | 3 | Cold email outreach, tough customer support replies, and PR newsworthiness scoring. |
-| [Coding & Engineering](#08-coding-engineering) | 5 | Systematic debugging, bug diagnosis, accessibility, UI motion engineering, code audits, and agent handoffs. |
+| [Coding & Engineering](#08-coding-engineering) | 8 | Systematic debugging, bug diagnosis, accessibility, UI motion engineering, code audits, and agent handoffs. |
 | [Documents, Slides & Data](#09-documents-data) | 8 | Executive decks, slideshows, designed PDFs/reports, Excel audits, data cleaning, KPI dashboards, and Obsidian. |
-| [Research & Learning](#10-research-learning) | 4 | Multi-source deep research, academic literature reviews, Socratic tutoring, and video understanding. |
+| [Research & Learning](#10-research-learning) | 6 | Multi-source deep research, academic literature reviews, Socratic tutoring, and video understanding. |
 | [Business, Legal & Ops](#11-business-legal-ops) | 5 | Contract review, SOP writing, meeting minutes, hiring scorecards, and project budget planning. |
-| [Agent Meta & Security](#12-meta-security) | 8 | Skill creation, NVIDIA skill safety inspection, brainstorming, plan grilling, token compression, and critique. |
+| [Agent Meta & Security](#12-meta-security) | 9 | Skill creation, NVIDIA skill safety inspection, brainstorming, plan grilling, token compression, and critique. |
 | [Cloud, Backend & Database](#13-cloud-database) | 7 | Neon Lakebase Postgres, Auth, Object Storage, Functions, Realtime live queries, and AI Gateway. |
 
 ## Full Skill Index
@@ -114,6 +114,9 @@ Frontend aesthetics, visual design, brand marks, banners, algorithmic art, diagr
 | [`blender-horror-style`](./categories/03-image-design-ui/blender-horror-style/SKILL.md) | Psychological horror art direction for Blender environments and analog tension lighting. | No | MIT | [Upstream](https://github.com/arjun988/blender-skills/tree/main/.cursor/skills/horror-style) |
 | [`papermorph`](./categories/03-image-design-ui/papermorph/SKILL.md) | Visual document/paper transformation and editorial layout aesthetics. | No | MIT | [Upstream](https://github.com/DozenTwelve/Papermorph/tree/main/.claude/skills/papermorph) |
 | [`unslop`](./categories/03-image-design-ui/unslop/SKILL.md) | Turns AI-looking UI into a deliberate, designed interface across 9 passes: spacing, color, icons, copy, type, layout, details, visuals, and motion. | No | CC-BY-4.0 | [Upstream](https://github.com/heydamir/unslop) |
+| [`impeccable`](./categories/03-image-design-ui/impeccable/SKILL.md) | Design vocabulary for coding agents: steer with polish, bolder, quieter, distill, and audit with critique. | No | Apache-2.0 | [Upstream](https://github.com/pbakaus/impeccable/blob/main/.agents/skills/impeccable/SKILL.md) |
+| [`hallmark`](./categories/03-image-design-ui/hallmark/SKILL.md) | Anti-AI-slop design discipline for Claude Code, Cursor, and Codex to break out of generic templates. | No | MIT | [Upstream](https://github.com/Nutlope/hallmark/blob/main/skills/hallmark/SKILL.md) |
+| [`unslop-dashboard`](./categories/03-image-design-ui/unslop-dashboard/SKILL.md) | Turns vibecoded dashboards into calm, legible, deliberately designed analytics interfaces. | No | MIT | [Upstream](https://github.com/yasirnoori/unslop-dashboard/blob/main/unslop-dashboard/SKILL.md) |
 
 <a id="04-writing-copy"></a>
 ### Writing, Editing & Copy (`categories/04-writing-copy/`)
@@ -128,6 +131,7 @@ De-AI humanizing, conversion copywriting, long-form articles, brand discovery, v
 | [`article-writing`](./categories/04-writing-copy/article-writing/SKILL.md) | Structured research-backed article & blog post writing with clear flow and voice. | No | MIT | [Upstream](https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/plugins/devin/skills/article-writing) |
 | [`brand-discovery`](./categories/04-writing-copy/brand-discovery/SKILL.md) | Extract positioning, voice, audience truths, and messaging pillars for any brand. | No | MIT | [Upstream](https://github.com/affaan-m/ECC/tree/88e768f5966094ce7ee163d205ce61c0a566ae31/plugins/devin/skills/brand-discovery) |
 | [`first-reader`](./categories/04-writing-copy/first-reader/SKILL.md) | Honest developmental reader critique identifying confusion, drag, and weak hooks in drafts. | No | MIT | [Upstream](https://github.com/Shubhamsaboo/awesome-llm-apps/tree/920ea3bbd91ae1ca4536aad2553bad95d513925d/agent_skills/first-reader) |
+| [`stop-slop`](./categories/04-writing-copy/stop-slop/SKILL.md) | Heuristic engine removing AI prose tells, filler adverbs, staged binary contrasts, and flat cadence. | No | MIT | [Upstream](https://github.com/hardikpandya/stop-slop/blob/main/SKILL.md) |
 
 <a id="05-marketing-seo"></a>
 ### Marketing, SEO & Ads (`categories/05-marketing-seo/`)
@@ -182,6 +186,9 @@ Systematic debugging, bug diagnosis, accessibility, UI motion engineering, code 
 | [`systematic-debugging`](./categories/08-coding-engineering/systematic-debugging/SKILL.md) | Disciplined root-cause investigation before writing fixes — stops guess-and-check loops. | No | MIT | [Upstream](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging) |
 | [`diagnosing-bugs`](./categories/08-coding-engineering/diagnosing-bugs/SKILL.md) | Structured bug reproduction, hypothesis narrowing, and targeted diagnostic instrumentation. | No | MIT | [Upstream](https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/engineering/diagnosing-bugs) |
 | [`claude-handoff`](./categories/08-coding-engineering/claude-handoff/SKILL.md) | Write lossless context handoffs so fresh agent sessions resume complex work seamlessly. | No | MIT | [Upstream](https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/in-progress/claude-handoff) |
+| [`karpathy-guidelines`](./categories/08-coding-engineering/karpathy-guidelines/SKILL.md) | Derived from Andrej Karpathy's observations: think before coding, simplicity first, surgical edits, and goal-driven checks. | No | No license stated (attribution) | [Upstream](https://github.com/multica-ai/andrej-karpathy-skills/blob/main/skills/karpathy-guidelines/SKILL.md) |
+| [`archify`](./categories/08-coding-engineering/archify/SKILL.md) | Turns any idea, plan, or codebase into an interactive diagram or one-page visual explainer (10 diagram types). | No | Apache-2.0 | [Upstream](https://github.com/tt-a1i/archify/blob/main/archify/SKILL.md) |
+| [`graphify`](./categories/08-coding-engineering/graphify/SKILL.md) | Turns any codebase, docs, SQL schemas, configs, and PDFs into a queryable knowledge graph. | No | Apache-2.0 | [Upstream](https://github.com/Graphify-Labs/graphify/blob/v8/skills/graphify/SKILL.md) |
 
 <a id="09-documents-data"></a>
 ### Documents, Slides & Data (`categories/09-documents-data/`)
@@ -210,6 +217,8 @@ Multi-source deep research, academic literature reviews, Socratic tutoring, and 
 | [`literature-review`](./categories/10-research-learning/literature-review/SKILL.md) | Systematic academic literature reviews with documented search methodology and citations. | No | MIT | [Upstream](https://github.com/K-Dense-AI/scientific-agent-skills/tree/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/literature-review) |
 | [`socratic-tutor`](./categories/10-research-learning/socratic-tutor/SKILL.md) | Teaches concepts through probing questions, withholding answers until you reason it out. | No | MIT | [Upstream](https://github.com/HKUDS/DeepTutor/tree/37d9d984683e014a17c01751baf391dbe2933eec/eduhub/skills/registry.official.deeptutor/socratic-tutor) |
 | [`video-analysis`](./categories/10-research-learning/video-analysis/SKILL.md) | Analyze video pacing, hooks, structure, retention beats, and visual storytelling cues. | Optional | MIT | [Upstream](https://github.com/ericosiu/ai-marketing-skills/tree/main/video-analysis) |
+| [`last30days`](./categories/10-research-learning/last30days/SKILL.md) | Researches any topic across Reddit, X, YouTube, TikTok, and the web focused on the last 30 days. | No | MIT | [Upstream](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) |
+| [`karpathy-llm-wiki`](./categories/10-research-learning/karpathy-llm-wiki/SKILL.md) | Implements Andrej Karpathy's LLM-maintained personal knowledge wiki pattern across Markdown files. | No | MIT | [Upstream](https://github.com/Astro-Han/karpathy-llm-wiki/blob/main/SKILL.md) |
 
 <a id="11-business-legal-ops"></a>
 ### Business, Legal & Ops (`categories/11-business-legal-ops/`)
@@ -237,8 +246,9 @@ Skill creation, NVIDIA skill safety inspection, brainstorming, plan grilling, to
 | [`grilling`](./categories/12-meta-security/grilling/SKILL.md) | Relentlessly questions your assumptions and edge cases until your plan is airtight. | No | MIT | [Upstream](https://github.com/mattpocock/skills/tree/688f28b1fffc493a91d0d92f4a41ec1a8a853194/skills/productivity/grilling) |
 | [`design-critique`](./categories/12-meta-security/design-critique/SKILL.md) | Sharp product & visual design critique covering hierarchy, friction, and missed states. | No | MIT | [Upstream](https://github.com/paperclipai/paperclip/tree/50ddda90425bd35891692cb0fc9b3decbc788810/packages/skills-catalog/catalog/optional/product/design-critique) |
 | [`caveman`](./categories/12-meta-security/caveman/SKILL.md) | Ultra-concise terse agent responses that cut output tokens dramatically without losing substance. | No | MIT | [Upstream](https://github.com/JuliusBrussee/caveman/tree/95227c7c981aa64e97c2398cb3d704e2612fe4b7/plugins/caveman/skills/caveman) |
-| [`ponytail`](./categories/12-meta-security/ponytail/SKILL.md) | Structured personal workflow & task context manager for long-running AI agent work. | No | MIT | [Upstream](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail) |
-| [`ponytail-audit`](./categories/12-meta-security/ponytail-audit/SKILL.md) | Audits your project, workspace, or agent instructions for clutter, drift, and broken rules. | No | MIT | [Upstream](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail-audit) |
+| [`ponytail`](./categories/12-meta-security/ponytail/SKILL.md) | Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read. | No | MIT | [Upstream](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail) |
+| [`ponytail-audit`](./categories/12-meta-security/ponytail-audit/SKILL.md) | Quality audit of a whole repo: bugs, security, real load, missing tests, speed, and dead code to delete — most important first. | No | MIT | [Upstream](https://github.com/DietrichGebert/ponytail/tree/c01848810e995f356b91dfcf5d1d24fa8c5dda67/.openclaw/skills/ponytail-audit) |
+| [`autoresearch`](./categories/12-meta-security/autoresearch/SKILL.md) | Karpathy-inspired autonomous goal-directed iteration loop: measure, hypothesize, change, keep or revert. | No | MIT | [Upstream](https://github.com/uditgoenka/autoresearch/blob/master/.agents/skills/autoresearch/SKILL.md) |
 
 <a id="13-cloud-database"></a>
 ### Cloud, Backend & Database (`categories/13-cloud-database/`)
@@ -262,3 +272,7 @@ Neon Lakebase Postgres, Auth, Object Storage, Functions, Realtime live queries, 
 - **Higgsfield Editorial Motion Graphics:** Hosted MCP skill (`https://mcp.higgsfield.ai/mcp`) requiring a Higgsfield account; documented with setup instructions and starter prompts.
 - **Platform Compatibility:** `ghost-editor` is built for Apple-silicon Macs; `claude-shorts` runs via WSL 2 on Windows (use `ffmpeg-skill` or `video-studio-clip-miner-pro` natively on Windows).
 - **Safety First:** Always review third-party skills with [`skill-inspector`](./categories/12-meta-security/skill-inspector/SKILL.md) (NVIDIA) before running them on sensitive workspaces.
+
+---
+
+_Maintained in [maruf-pfc/awesome-skills](https://github.com/maruf-pfc/awesome-skills). Organized with one commit per category. Website UI redesigned using [unslop](https://github.com/heydamir/unslop) (CC BY 4.0, @heydamir)._

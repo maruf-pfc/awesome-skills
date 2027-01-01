@@ -69,13 +69,13 @@
       { id: "motion-graphics", label: "Motion graphics", primary: "huashu-motion", runners: ["hyperframes", "remotion-best-practices", "cuboid-carousel"], note: "Iterate on specific animation beats by pointing directly at a frame." },
     ]},
     { id: "design", label: "Design UI / art", icon: "palette", situations: [
-      { id: "build-website", label: "Website or app UI", primary: "frontend-design", runners: ["unslop", "design-taste-frontend", "emil-design-eng", "accessibility-engineering"], note: "Encourages deliberate palette, type, and layout choices rather than generic templates." },
+      { id: "build-website", label: "Website or app UI", primary: "frontend-design", runners: ["unslop", "impeccable", "hallmark", "unslop-dashboard", "design-taste-frontend", "emil-design-eng"], note: "Combine Frontend Design with Unslop, Impeccable, or Hallmark to eliminate generic AI UI patterns." },
       { id: "design-graphics", label: "Posters, banners, logos", primary: "visual-design", runners: ["banner-design", "taste-brand-mark", "algorithmic-art"], note: "Pair composition discipline with geometric SVG brand marks." },
-      { id: "explain-concept", label: "System diagrams", primary: "diagram-maker", runners: ["papermorph", "executive-deck", "algorithmic-art"], note: "Clean flowcharts, system boundaries, and architecture figures." },
+      { id: "explain-concept", label: "System diagrams", primary: "archify", runners: ["diagram-maker", "graphify", "papermorph", "executive-deck"], note: "Interactive architecture explainers, flowcharts, and queryable codebase graphs." },
       { id: "3d-art", label: "Blender 3D style", primary: "blender-realistic-style", runners: ["blender-horror-style", "cartoon-3d-short"], note: "Guides real-world scale, PBR accuracy, and lighting mood." },
     ]},
     { id: "write", label: "Write and edit", icon: "pen", situations: [
-      { id: "polish-writing", label: "De-AI a draft", primary: "humanizer", runners: ["first-reader", "copywriting", "grilling"], note: "Strips repetitive phrasing, staged openers, and dash overload while preserving meaning." },
+      { id: "polish-writing", label: "De-AI a draft", primary: "humanizer", runners: ["stop-slop", "first-reader", "copywriting", "grilling"], note: "Humanizer and Stop Slop strip repetitive AI phrasing, staged openers, and flat cadence while preserving meaning." },
       { id: "write-copy", label: "Landing page copy", primary: "copywriting", runners: ["contentskills-viral-hooks", "article-writing", "humanizer"], note: "Run Humanizer afterward to tighten voice and remove generic phrasing." },
       { id: "branding", label: "Brand voice", primary: "brand-discovery", runners: ["taste-brand-mark", "copywriting", "marketing-plan"], note: "Defines positioning and messaging pillars before writing campaigns." },
     ]},
@@ -90,9 +90,9 @@
       { id: "yt-research", label: "YouTube research", primary: "yt-competitive-analysis", runners: ["video-analysis", "contentskills-viral-hooks", "deep-research"], note: "Surfaces outlier videos, hook patterns, and channel content gaps." },
     ]},
     { id: "code", label: "Code and review", icon: "code", situations: [
-      { id: "debug-code", label: "Stubborn bug", primary: "systematic-debugging", runners: ["diagnosing-bugs", "claude-handoff", "grilling"], note: "Enforces reproduction and root-cause proof before editing code." },
-      { id: "polish-code", label: "Motion and a11y", primary: "emil-design-eng", runners: ["accessibility-engineering", "frontend-design", "design-critique"], note: "Decides what should animate, picks curves, and respects reduced motion." },
-      { id: "audit-site", label: "Audit quality", primary: "accessibility-engineering", runners: ["seo-technical", "ponytail-audit", "skill-inspector"], note: "Covers WCAG 2.2 AA, technical SEO, workspace rules, and skill safety." },
+      { id: "debug-code", label: "Stubborn bug", primary: "systematic-debugging", runners: ["diagnosing-bugs", "ponytail", "karpathy-guidelines", "claude-handoff"], note: "Enforces reproduction and root-cause proof before writing the smallest surgical fix." },
+      { id: "polish-code", label: "Minimalism and craft", primary: "ponytail", runners: ["karpathy-guidelines", "emil-design-eng", "accessibility-engineering", "impeccable"], note: "Lazy senior dev mode and Karpathy guidelines prevent over-engineering and unnecessary abstractions." },
+      { id: "audit-site", label: "Audit quality", primary: "ponytail-audit", runners: ["accessibility-engineering", "seo-technical", "graphify", "skill-inspector"], note: "Covers bugs, security, load, dead code, WCAG 2.2 AA, technical SEO, and skill safety." },
     ]},
     { id: "docs", label: "Slides and data", icon: "file", situations: [
       { id: "create-docs", label: "PDF, CV or notes", primary: "kami", runners: ["nano-pdf", "obsidian-markdown", "executive-deck"], note: "Typography-first layout for reports, resumes, and one-pagers." },
@@ -100,8 +100,8 @@
       { id: "analyze-data", label: "Excel or CSV audit", primary: "audit-xls", runners: ["data-cleaning", "kpi-dashboard", "budget-planner"], note: "Finds broken formulas and logs every cleaning step." },
     ]},
     { id: "research", label: "Research and learn", icon: "search", situations: [
-      { id: "research-deep", label: "Deep research", primary: "deep-research", runners: ["literature-review", "yt-competitive-analysis", "video-analysis"], note: "Synthesizes multiple sources with explicit methodology." },
-      { id: "learn-topic", label: "Socratic tutoring", primary: "socratic-tutor", runners: ["literature-review", "diagram-maker"], note: "Teaches through questions rather than handing out answers." },
+      { id: "research-deep", label: "Deep research", primary: "last30days", runners: ["deep-research", "literature-review", "graphify", "yt-competitive-analysis"], note: "Last 30 Days scans Reddit, X, YouTube, TikTok, and web discussions; Deep Research synthesizes broader sources." },
+      { id: "learn-topic", label: "Tutor or LLM wiki", primary: "socratic-tutor", runners: ["karpathy-llm-wiki", "literature-review", "diagram-maker"], note: "Learn through questions or maintain a persistent Karpathy-style knowledge wiki." },
     ]},
     { id: "sales", label: "Sales, PR, ops", icon: "briefcase", situations: [
       { id: "sales-outreach", label: "Cold outreach", primary: "cold-email", runners: ["humanizer", "copywriting", "brand-discovery"], note: "Direct outbound messages without template fluff." },
@@ -111,7 +111,7 @@
     { id: "meta", label: "Build or audit skills", icon: "shield", situations: [
       { id: "build-skill", label: "Inspect or author", primary: "skill-inspector", runners: ["skill-creator", "ponytail-audit", "claude-handoff"], note: "Run NVIDIA Skill Inspector before installing unfamiliar third-party skills." },
       { id: "plan-project", label: "Stress-test a plan", primary: "grilling", runners: ["brainstorming", "design-critique", "ponytail"], note: "Sharp questioning exposes missing constraints before implementation." },
-      { id: "agent-workflow", label: "Save context/tokens", primary: "caveman", runners: ["claude-handoff", "ponytail", "ponytail-audit"], note: "Concise outputs and structured session handoffs." },
+      { id: "agent-workflow", label: "Save tokens and loop", primary: "caveman", runners: ["ponytail", "autoresearch", "claude-handoff", "ponytail-audit"], note: "Caveman cuts output fluff, Ponytail keeps diffs minimal, and Autoresearch runs measurable iteration loops." },
     ]},
     { id: "cloud", label: "Cloud and Postgres", icon: "database", situations: [
       { id: "build-backend", label: "Neon backend", primary: "neon", runners: ["neon-postgres", "neon-auth", "neon-functions", "neon-realtime", "neon-object-storage", "neon-ai-gateway"], note: "Entry router across your pre-installed Neon Lakebase skills." },
