@@ -262,7 +262,3 @@ Neon Lakebase Postgres, Auth, Object Storage, Functions, Realtime live queries, 
 - **Higgsfield Editorial Motion Graphics:** Hosted MCP skill (`https://mcp.higgsfield.ai/mcp`) requiring a Higgsfield account; documented with setup instructions and starter prompts.
 - **Platform Compatibility:** `ghost-editor` is built for Apple-silicon Macs; `claude-shorts` runs via WSL 2 on Windows (use `ffmpeg-skill` or `video-studio-clip-miner-pro` natively on Windows).
 - **Safety First:** Always review third-party skills with [`skill-inspector`](./categories/12-meta-security/skill-inspector/SKILL.md) (NVIDIA) before running them on sensitive workspaces.
-
----
-
-_Maintained in [maruf-pfc/awesome-skills](https://github.com/maruf-pfc/awesome-skills). Organized with one commit per category. Website UI redesigned using [unslop](https://github.com/heydamir/unslop) (CC BY 4.0, @heydamir)._
